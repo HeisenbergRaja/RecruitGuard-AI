@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Large raw / duplicate datasets (place EMSCAD CSV in data/fake_job_postings.csv locally)
+archive/
+data/fake_job_postings.csv
+data/synthetic_fallback_jobs.csv
+
+# Large rebuildable index & local runtime investigation state
+artifacts/genuine_reference_index.joblib
+artifacts/evidence_timeline.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,101 @@
+{
+  "dataset_source": "EMSCAD (Real Dataset)",
+  "dataset_path": "C:\\Users\\Heisenberg Raja\\OneDrive\\Desktop\\RecruitGuard\\data\\fake_job_postings.csv",
+  "is_synthetic": false,
+  "total_samples": 17880,
+  "train_samples": 14304,
+  "test_samples": 3576,
+  "legitimate_count": 17014,
+  "fraudulent_count": 866,
+  "accuracy": 0.9681,
+  "precision": 0.6175,
+  "recall": 0.896,
+  "f1_score": 0.7311,
+  "roc_auc": 0.983,
+  "confusion_matrix": [
+    [
+      3307,
+      96
+    ],
+    [
+      18,
+      155
+    ]
+  ],
+  "model_config": {
+    "vectorizer": "TfidfVectorizer",
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "classifier": "LogisticRegression",
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "split": "80:20 stratified",
+    "random_state": 42
+  },
+  "top_global_fraud_features": [
+    {
+      "feature": "link",
+      "weight": 5.5471
+    },
+    {
+      "feature": "earn",
+      "weight": 3.8016
+    },
+    {
+      "feature": "aptitude",
+      "weight": 3.7993
+    },
+    {
+      "feature": "data entry",
+      "weight": 3.6772
+    },
+    {
+      "feature": "high school",
+      "weight": 3.3823
+    },
+    {
+      "feature": "money",
+      "weight": 3.3778
+    },
+    {
+      "feature": "000",
+      "weight": 3.2362
+    },
+    {
+      "feature": "subsea",
+      "weight": 3.1149
+    },
+    {
+      "feature": "cash",
+      "weight": 3.1022
+    },
+    {
+      "feature": "engineering",
+      "weight": 3.0176
+    },
+    {
+      "feature": "offshore",
+      "weight": 2.9853
+    },
+    {
+      "feature": "clerk",
+      "weight": 2.9756
+    },
+    {
+      "feature": "financing",
+      "weight": 2.7097
+    },
+    {
+      "feature": "work home",
+      "weight": 2.7057
+    },
+    {
+      "feature": "experience required",
+      "weight": 2.7027
+    }
+  ],
+  "trained_at_utc": "2026-12-24T08:12:50.508591+00:00"
+}

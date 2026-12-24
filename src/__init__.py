@@ -1,0 +1,1 @@
+"""RecruitGuard AI core package."""
